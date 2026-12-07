@@ -3,17 +3,17 @@
     <channel>
         <title>SuMeeting</title>
         <item>
-            <title>1.6.4</title>
-            <pubDate>Mon, 07 Dec 2026 14:26:47 +0200</pubDate>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>1.6.4</sparkle:shortVersionString>
+            <title>1.6.5</title>
+            <pubDate>Mon, 07 Dec 2026 21:23:42 +0200</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>1.6.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/b4udie/sumeeting-releases/releases/download/v1.6.4/SuMeeting-1.6.4.zip" length="596226909" type="application/octet-stream" sparkle:edSignature="aoincoA9+n/emC463Wn86SpIKuHdK6n3sgY6lm1u2lLeF9W2OLVTVIzneiUx6KWdecVwvfNxZyKJqbkZicWoBg=="/>
+            <enclosure url="https://github.com/b4udie/sumeeting-releases/releases/download/v1.6.5/SuMeeting-1.6.5.zip" length="596284526" type="application/octet-stream" sparkle:edSignature="R9vKeEcmeD4OqReyEBrKtbS/D64IIWt8YGr9riLSaq4lHbr7MdIyaHjIWA+snlXFU3Ssutq+jCyXP+sF2GuXBg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/b4udie/sumeeting-releases/releases/download/v1.6.4/SuMeeting40-39.delta" sparkle:deltaFrom="39" length="873522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QlyOibap9VpeihTVfAPjScwVuDbDmxL3Y0o1rYoBMXFi0hS8NZFMAulpGR5c3ma6vHFEVtsNok3dM8BstL2XCw=="/>
-                <enclosure url="https://github.com/b4udie/sumeeting-releases/releases/download/v1.6.4/SuMeeting40-38.delta" sparkle:deltaFrom="38" length="874354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tY3HxpncKk+vR8pr38WYlPpJv9arbpMSQYKSTT0zaHXCn2acLAzGhH7T0tGJxaBE04U1ilYXxqoQC29Ihh6JAQ=="/>
-                <enclosure url="https://github.com/b4udie/sumeeting-releases/releases/download/v1.6.4/SuMeeting40-37.delta" sparkle:deltaFrom="37" length="875102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="doU7HMVIZUN0YaMZKvl+b0wEkH6fW5vBqPxJaDcYvd8VSGvdFhpHRR7Spcly1PnWyVK16W2L1ERQz0sbbgGYAw=="/>
+                <enclosure url="https://github.com/b4udie/sumeeting-releases/releases/download/v1.6.5/SuMeeting41-40.delta" sparkle:deltaFrom="40" length="819910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mIktGxctoR8ZPzNS0PGm9X05DHUlB13/EZPV1mfq90y1qEEVlydTmKpTRdTbRvRpUYgIq9e3tiGt+W6vTl6lDA=="/>
+                <enclosure url="https://github.com/b4udie/sumeeting-releases/releases/download/v1.6.5/SuMeeting41-39.delta" sparkle:deltaFrom="39" length="884882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fSKsyxeDWdpRJTD+ViKA+XxqSUjGfN5fLz+36G6x1/tUXVMim5hX6RsnxoILWMAGsSHfo11jSZxmkhwfgCoyAQ=="/>
+                <enclosure url="https://github.com/b4udie/sumeeting-releases/releases/download/v1.6.5/SuMeeting41-38.delta" sparkle:deltaFrom="38" length="885422" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Bou4K3GTzMqk6rCX62ve2VrmXVqDYENQnZpytPhIQ1vXxX08Dy1/MpjbTIS47B+iA428HMyV3stUrWBz7r37AA=="/>
             </sparkle:deltas>
         </item>
         <item>
